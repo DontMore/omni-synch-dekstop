@@ -1,0 +1,5 @@
+/run/media/muhardi/Hardisk/Coding/omni-sync/build/CMakeFiles/QtHelloApp.dir
+/run/media/muhardi/Hardisk/Coding/omni-sync/build/CMakeFiles/edit_cache.dir
+/run/media/muhardi/Hardisk/Coding/omni-sync/build/CMakeFiles/rebuild_cache.dir
+/run/media/muhardi/Hardisk/Coding/omni-sync/build/CMakeFiles/QtHelloApp_autogen_timestamp_deps.dir
+/run/media/muhardi/Hardisk/Coding/omni-sync/build/CMakeFiles/QtHelloApp_autogen.dir

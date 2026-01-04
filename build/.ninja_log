@@ -1,0 +1,8 @@
+# ninja log v7
+1	78	1767523903032104900	QtHelloApp_autogen/timestamp	d5ca9b82cf7181cc
+1	78	1767523903032104900	QtHelloApp_autogen/mocs_compilation.cpp	d5ca9b82cf7181cc
+1	78	1767523903032104900	/run/media/muhardi/Hardisk/Coding/omni-sync/build/QtHelloApp_autogen/timestamp	d5ca9b82cf7181cc
+1	78	1767523903032104900	/run/media/muhardi/Hardisk/Coding/omni-sync/build/QtHelloApp_autogen/mocs_compilation.cpp	d5ca9b82cf7181cc
+78	87	1767523903039104900	CMakeFiles/QtHelloApp.dir/QtHelloApp_autogen/mocs_compilation.cpp.o	36cb656ea59d72ec
+79	1327	1767523903040104900	CMakeFiles/QtHelloApp.dir/main.cpp.o	3b144c2b89f56f16
+1328	1532	1767523904289092900	QtHelloApp	8b225496bc8333c5
